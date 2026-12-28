@@ -1,0 +1,70 @@
+{
+  "codechef": {
+    "rating": 1738,
+    "highest": 1851,
+    "stars": 3,
+    "solved": 357,
+    "global_rank": null
+  },
+  "codeforces": {
+    "rating": 1244,
+    "max_rating": 1577,
+    "rank": "Pupil",
+    "max_rank": "Specialist",
+    "solved": 375,
+    "contests": 88
+  },
+  "gfg": {
+    "score": 3390,
+    "solved": 1167,
+    "by_difficulty": {
+      "easy": 386,
+      "medium": 550,
+      "basic": 142,
+      "hard": 87,
+      "school": 2
+    }
+  },
+  "github": {
+    "forks": 16,
+    "languages": [
+      {
+        "name": "C++",
+        "pct": 21.0
+      },
+      {
+        "name": "JavaScript",
+        "pct": 21.0
+      },
+      {
+        "name": "Java",
+        "pct": 17.0
+      },
+      {
+        "name": "Python",
+        "pct": 12.0
+      },
+      {
+        "name": "HTML",
+        "pct": 12.0
+      },
+      {
+        "name": "TypeScript",
+        "pct": 5.0
+      }
+    ],
+    "public_repos": 44,
+    "stars": 100
+  },
+  "leetcode": {
+    "solved": 1184,
+    "easy": 351,
+    "medium": 651,
+    "hard": 182,
+    "rating": 1907,
+    "global_rank": 39702,
+    "top_pct": 4.55,
+    "contests": 51
+  },
+  "updated": "28 Dec 2026"
+}

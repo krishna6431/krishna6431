@@ -65,7 +65,13 @@ public class Krishna {
 
 ## Problem Solving
 
-3000+ DSA problems solved · LeetCode Knight (2067) · CodeChef 4-star (1851) · Codeforces Specialist (1577)
+3000+ DSA problems solved across platforms. Live stats, refreshed daily by GitHub Actions:
+
+<div align="center">
+
+<img src="./assets/problem-solving.svg" alt="LeetCode, Codeforces, CodeChef and GeeksforGeeks stats" width="100%"/>
+
+</div>
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-krishna__6431-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/krishna_6431/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-mr__krishna-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/mr_krishna)
@@ -80,6 +86,8 @@ public class Krishna {
 <img src="./assets/top-languages.svg" alt="Most used languages" width="49%"/>
 
 </div>
+
+<sub>Stat cards are generated daily by a GitHub Actions workflow in this repo ([scripts/generate_stats.py](./scripts/generate_stats.py)) from the GitHub, LeetCode, Codeforces, CodeChef, and GeeksforGeeks APIs - no third-party card service.</sub>
 
 ---
 

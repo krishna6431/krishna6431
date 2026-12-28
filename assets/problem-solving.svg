@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Problem solving stats">
+  <rect width="1000" height="250" rx="14" fill="#0d1117" stroke="#30363d"/>
+
+  <text x="28" y="42" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#e6edf3">Problem Solving</text>
+  <text x="972" y="42" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">auto-updated daily · 28 Dec 2026</text>
+  <rect x="28" y="60" width="235" height="162" rx="12" fill="#161b22" stroke="#30363d"/>
+  <rect x="28" y="60" width="235" height="4" fill="#ffa116"/>
+  <text x="46" y="92" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffa116">LeetCode</text>
+  <text x="46" y="128" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e6edf3">1,184</text>
+  <text x="46" y="148" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">problems solved</text>
+  <text x="46" y="172" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Contest rating</text><text x="245" y="172" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">1,907</text>
+  <text x="46" y="192" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Easy / Med / Hard</text><text x="245" y="192" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">351 / 651 / 182</text>
+  <text x="46" y="212" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Global rank</text><text x="245" y="212" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">39,702</text>
+  <text x="46" y="232" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Contests</text><text x="245" y="232" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">51</text>
+  <rect x="275" y="60" width="235" height="162" rx="12" fill="#161b22" stroke="#30363d"/>
+  <rect x="275" y="60" width="235" height="4" fill="#1f8acb"/>
+  <text x="293" y="92" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#1f8acb">Codeforces</text>
+  <text x="293" y="128" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e6edf3">375</text>
+  <text x="293" y="148" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">problems solved</text>
+  <text x="293" y="172" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Rating</text><text x="492" y="172" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">1,244 (Pupil)</text>
+  <text x="293" y="192" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Max rating</text><text x="492" y="192" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">1,577 (Specialist)</text>
+  <text x="293" y="212" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Contests</text><text x="492" y="212" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">88</text>
+  <rect x="522" y="60" width="235" height="162" rx="12" fill="#161b22" stroke="#30363d"/>
+  <rect x="522" y="60" width="235" height="4" fill="#d97706"/>
+  <text x="540" y="92" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#d97706">CodeChef</text>
+  <text x="540" y="128" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e6edf3">357</text>
+  <text x="540" y="148" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">problems solved</text>
+  <text x="540" y="172" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Rating</text><text x="739" y="172" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">1,738 · 3★</text>
+  <text x="540" y="192" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Highest rating</text><text x="739" y="192" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">1,851</text>
+  <text x="540" y="212" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Global rank</text><text x="739" y="212" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">-</text>
+  <rect x="769" y="60" width="235" height="162" rx="12" fill="#161b22" stroke="#30363d"/>
+  <rect x="769" y="60" width="235" height="4" fill="#2f8d46"/>
+  <text x="787" y="92" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#2f8d46">GeeksforGeeks</text>
+  <text x="787" y="128" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e6edf3">1,167</text>
+  <text x="787" y="148" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">problems solved</text>
+  <text x="787" y="172" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Coding score</text><text x="986" y="172" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">3,390</text>
+  <text x="787" y="192" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Easy / Med / Hard</text><text x="986" y="192" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#e6edf3">386 / 550 / 87</text>
+</svg>
