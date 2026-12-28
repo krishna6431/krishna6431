@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Krishna Kant Verma - Software Engineer at Amazon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#111827"/><stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow1"><stop offset="0" stop-color="#22c55e" stop-opacity=".35"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".4"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1000" height="220" rx="18" fill="url(#bg)"/>
+  <circle cx="120" cy="30" r="190" fill="url(#glow1)"/><circle cx="900" cy="210" r="230" fill="url(#glow2)"/>
+  <g stroke="#ffffff" stroke-opacity=".05"><path d="M0 55H1000M0 110H1000M0 165H1000M125 0V220M250 0V220M375 0V220M500 0V220M625 0V220M750 0V220M875 0V220"/></g>
+  <rect x="28" y="24" width="944" height="172" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".14"/>
+  <circle cx="58" cy="52" r="6" fill="#f87171"/><circle cx="80" cy="52" r="6" fill="#fbbf24"/><circle cx="102" cy="52" r="6" fill="#22c55e"/>
+  <text x="500" y="98" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="42" font-weight="800" fill="#f8fafc">Krishna Kant Verma</text>
+  <text x="500" y="132" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="19" fill="url(#accent)">Software Engineer @ Amazon · M.Tech CSE, IIT Patna</text>
+  <text x="500" y="163" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#cbd5e1">Java · Spring Boot · AWS · Microservices · System Design · Full-Stack Products</text>
+</svg>
