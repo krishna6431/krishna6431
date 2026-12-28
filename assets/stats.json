@@ -26,35 +26,38 @@
     }
   },
   "github": {
+    "public_repos": 64,
+    "followers": 34,
+    "following": 18,
+    "stars": 100,
     "forks": 16,
     "languages": [
       {
+        "name": "TypeScript",
+        "pct": 27.9
+      },
+      {
         "name": "C++",
-        "pct": 21.0
+        "pct": 24.7
       },
       {
-        "name": "JavaScript",
-        "pct": 21.0
-      },
-      {
-        "name": "Java",
-        "pct": 17.0
-      },
-      {
-        "name": "Python",
-        "pct": 12.0
+        "name": "Jupyter Notebook",
+        "pct": 20.9
       },
       {
         "name": "HTML",
-        "pct": 12.0
+        "pct": 20.2
       },
       {
-        "name": "TypeScript",
-        "pct": 5.0
+        "name": "JavaScript",
+        "pct": 2.1
+      },
+      {
+        "name": "Java",
+        "pct": 1.4
       }
     ],
-    "public_repos": 44,
-    "stars": 100
+    "contributions": 171
   },
   "leetcode": {
     "solved": 1184,
