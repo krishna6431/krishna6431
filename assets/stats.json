@@ -42,7 +42,7 @@
       },
       {
         "name": "Jupyter Notebook",
-        "pct": 20.9
+        "pct": 20.8
       },
       {
         "name": "HTML",
@@ -57,17 +57,17 @@
         "pct": 1.4
       }
     ],
-    "contributions": 175
+    "contributions": 176
   },
   "leetcode": {
-    "solved": 1184,
+    "solved": 1185,
     "easy": 351,
     "medium": 651,
-    "hard": 182,
+    "hard": 183,
     "rating": 1907,
     "global_rank": 39702,
     "top_pct": 4.55,
     "contests": 51
   },
-  "updated": "29 Dec 2026"
+  "updated": "30 Dec 2026"
 }
