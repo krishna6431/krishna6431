@@ -34,11 +34,11 @@
     "languages": [
       {
         "name": "TypeScript",
-        "pct": 27.9
+        "pct": 27.8
       },
       {
         "name": "C++",
-        "pct": 24.7
+        "pct": 24.6
       },
       {
         "name": "Jupyter Notebook",
@@ -54,10 +54,10 @@
       },
       {
         "name": "Java",
-        "pct": 1.4
+        "pct": 1.7
       }
     ],
-    "contributions": 176
+    "contributions": 181
   },
   "leetcode": {
     "solved": 1185,
@@ -69,5 +69,5 @@
     "top_pct": 4.55,
     "contests": 51
   },
-  "updated": "30 Dec 2026"
+  "updated": "31 Dec 2026"
 }
