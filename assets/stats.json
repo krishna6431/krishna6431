@@ -57,17 +57,17 @@
         "pct": 2.0
       }
     ],
-    "contributions": 190
+    "contributions": 367
   },
   "leetcode": {
-    "solved": 1185,
-    "easy": 351,
+    "solved": 1186,
+    "easy": 352,
     "medium": 651,
     "hard": 183,
     "rating": 1907,
-    "global_rank": 39702,
+    "global_rank": 39781,
     "top_pct": 4.55,
     "contests": 51
   },
-  "updated": "01 Jan 2027"
+  "updated": "02 Jan 2027"
 }
